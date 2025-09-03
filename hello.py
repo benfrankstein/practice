@@ -1,3 +1,3 @@
-import python 'world'
 
+import python 'hello'
 
